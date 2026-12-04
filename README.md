@@ -135,7 +135,7 @@ Full numbers are saved in `results/model_comparison.csv`.
 
 ### Do cross-validation and test scores agree?
 
-Yes, for every model. The largest gap between a CV mean and its test score is about 0.008 (Decision Tree precision), and most gaps are under 0.005. These differences are within the fold-to-fold standard deviations, so they are normal sampling noise and no model disagrees strongly. This also suggests that no model is overfitting the training data and that the test set is not unusually easy or hard. The Logistic Regression test scores are identical to the Week 1 baseline, which confirms the split is reproducible.
+Yes, for every model. The largest gap between a CV mean and its test score is about 0.008 (Decision Tree precision), and most gaps are under 0.005. A few gaps, such as Decision Tree precision (0.8306 in CV versus 0.8224 on test), are larger than the fold-to-fold standard devongly. This also suggests that no model is overfitting the training data and that the test set is not unusually easy or hard. The Logistic Regression test scores are identical to the Week 1 baseline, which confirms the split is reproducible.
 
 ### What the comparison shows
 
